@@ -2,14 +2,14 @@
 
 ## This Wiki will explain you all about the about the project . 
 
-* * 1.  Instruction 
+*   Instruction 
 
-* * 2.  Specification 
+*   Specification 
 
-* * 3.  Life Cycle 
+*   Life Cycle 
 
-* * 4.  Problems Encounter 
+*   Problems Encounter 
 
-* * 5.  Problems Approach 
-*   
-* * 6.  References 
+*   Problems Approach 
+   
+*   References 
