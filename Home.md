@@ -2,7 +2,7 @@
 
 ## This Wiki will explain you all about the about the project . 
 
-*   [Instruction](https://github.com/sarbjeetkumar/Racket-Project/wiki/Home/_edit)
+*   Instruction
 
 *   Racket Language 
 
