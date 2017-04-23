@@ -60,7 +60,8 @@ the result of applying some of the operators in the expression to some of the op
 ```
  Basic rules if its a number push on top of the stack.
 
- If its a operator pop two from stack and make the calculations and push the result on to the stack.
+ If its a operator pop two from stack and make the 
+  calculations and push the result on to the stack.
 
 
 ```
@@ -68,8 +69,31 @@ the result of applying some of the operators in the expression to some of the op
 
 ## The main question is which is valid RPN expression 🔢 
 
+```
+ Expression like this - - 6 (Clearly not )
+
+ Expression like this + 4  6 (Clearly not )
 
 
+```
+
+Valid RPN expressions always have one more number than operators. Every operator
+needs two operands, and so two operators need three operands, three need four, and so
+on. Also, note that the stack algorithm needs to work. It only works if the following two conditions hold .
+
+
+
+```
+
+  There are at least two numbers on the stack whenever an operator is read.
+
+  There is exactly one number on the stack when the end of the expression is reached.
+
+```
+
+
+### The first rule implies that every RPN expression must begin with two numbers. The second
+rule implies that every RPN expression must end with an operator.
 
     
 
