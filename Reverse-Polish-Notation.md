@@ -92,8 +92,8 @@ on. Also, note that the stack algorithm needs to work. It only works if the foll
 ```
 
 
-**The first rule implies that every RPN expression must begin with two numbers. The second
-**rule implies that every RPN expression must end with an operator.
+** The first rule implies that every RPN expression must begin with two numbers. The second **
+** rule implies that every RPN expression must end with an operator. **
 
     
 
