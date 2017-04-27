@@ -1,6 +1,6 @@
 # Welcome to the Racket-Project wiki! 
 
-## This Wiki will explain you all about the about the project . 
+## This Wiki will explain you all about the  project . 
 
 *   Instruction
 
